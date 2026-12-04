@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seoul Fire — Korean Spicy Foods</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header & Brand -->
+        <header class="top-header">
+            <div class="brand-section">
+                <h1 class="brand-name">SEOUL FIRE</h1>
+                <p class="brand-tagline">KOREAN SPICY FOODS</p>
+                <p class="slogan">Korean Flavors, Made for You</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav-bar">
+            <button class="nav-btn active">HOME</button>
+            <button class="nav-btn">FOOD</button>
+            <button class="nav-btn">DRINKS</button>
+            <button class="nav-btn">ORDERS</button>
+            <button class="nav-btn">SALES<br><span>REPORT</span></button>
+            <button class="nav-btn">SETTINGS</button>
+        </nav>
+
+        <div class="content-wrapper">
+            <!-- Menu Section -->
+            <main class="menu-section">
+                <div class="menu-header">
+                    <h2>MENU</h2>
+                    <button class="all-categories-btn">All Categories</button>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Tteokbokki -->
+                    <div class="menu-item" data-name="Tteokbokki" data-price="70">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ddx0vq5bUou1U2iTKL802o_hm7EKakEANysGToquQA&s=10\.jpg" alt="Tteokbokki">
+                        <h3>Tteokbokki</h3>
+                        <p class="price">$70.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+
+                    <!-- Kimchi Jjigae -->
+                    <div class="menu-item" data-name="Kimchi Jjigae" data-price="75">
+                        <img src="https://www.koreanbapsang.com/wp-content/uploads/2014/03/DSC5897-2-e1742780436647.jpg" alt="Kimchi Jjigae">
+                        <h3>Kimchi Jjigae</h3>
+                        <p class="price">$75.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+
+                    <!-- Buldak -->
+                    <div class="menu-item" data-name="Buldak" data-price="60">
+                        <img src="https://www.thatcutedish.com/wp-content/uploads/2021/10/buldak-korean-ramen-extra-cheesy-3-2.jpg" alt="Buldak">
+                        <h3>Buldak</h3>
+                        <p class="price">$60.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+
+                    <!-- Milkis -->
+                    <div class="menu-item" data-name="Milkis" data-price="29">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3cCpLCRJ2NEIrP0CYxwZV4NWLVAXM1_BlbllHcjg1HQ&s=10.jpg" alt="Milkis">
+                        <h3>Milkis</h3>
+                        <p class="price">$29.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Order Summary -->
+            <aside class="order-section">
+                <div class="order-header">
+                    <h3>YOUR ORDER</h3>
+                    <span class="group-label">Group 4</span>
+                </div>
+
+                <div id="order-items" class="order-items">
+                    <p class="empty-text">Your cart is empty</p>
+                </div>
+
+                <div class="korean-text">감사합니다!<br><small>Your order is on its way!</small></div>
+
+                <div class="totals">
+                    <div class="total-row">
+                        <span>SUBTOTAL</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="total-row">
+                        <span>DISCOUNT</span>
+                        <span>$0.00</span>
+                    </div>
+                    <div class="total-row final">
+                        <span>TOTAL</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                </div>
+
+                <div class="order-buttons">
+                    <button id="clear-btn" class="clear-btn">CLEAR ORDER</button>
+                    <button id="checkout-btn" class="checkout-btn">CHECK OUT</button>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
